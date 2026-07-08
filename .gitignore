@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.env
+runtime/
+*.db
+*.db-wal
+*.db-shm
+outputs/logs/*.json
+.DS_Store

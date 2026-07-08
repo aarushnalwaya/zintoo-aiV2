@@ -1,0 +1,15 @@
+# ==========================================================
+# OPTIONAL: heavyweight vision/forecasting tier.
+# Only install on a paid Render plan (>=2 GB RAM) if you want
+# FashionCLIP image search + Prophet. NOT needed for the
+# free-tier deployment, which runs fully on requirements.txt.
+# ==========================================================
+-r requirements.txt
+torch>=2.0.0
+torchvision>=0.15.0
+transformers>=4.30.0
+faiss-cpu>=1.7.4
+prophet>=1.1.4
+pandas>=2.0.0
+numpy>=1.24.0
+Pillow>=9.0.0

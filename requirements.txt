@@ -1,0 +1,12 @@
+# ==========================================================
+# Zintoo AI — Production runtime dependencies (v2)
+# Deliberately lean so the whole app fits Render's free tier
+# (512 MB RAM). No torch / faiss / prophet / pandas / numpy —
+# recommendation, forecasting and orchestration are implemented
+# in pure Python over SQLite (stdlib). See requirements-ml.txt
+# for the optional GPU/vision tier.
+# ==========================================================
+fastapi>=0.110.0,<0.116.0
+uvicorn[standard]>=0.27.0,<0.31.0   # includes websockets + uvloop + httptools
+python-multipart>=0.0.9             # multipart parsing for the image endpoint
+pydantic>=2.6.0,<3.0.0
